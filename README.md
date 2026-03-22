@@ -7,7 +7,7 @@
   |
   <a href="mailto:diegopozo@beyondhuman.services">Email</a>
   |
-  <a href="https://github.com/diegopozzzo/COLABORATIVO-UCV">UCV Collaboration</a>
+  <a href="https://github.com/diegopozzzo?tab=repositories">Repositories</a>
 </p>
 
 <p align="center">
@@ -20,30 +20,32 @@
 
 I work at the intersection of artificial intelligence, humanoid robotics, and applied innovation.
 
-Through **BEYONDHUMAN**, I build technology with real-world impact: from AI-powered systems and automation workflows to humanoid robot enablement, institutional demos, and interactive public experiences.
+I build across three focused fronts: **NONHUMAN**, **BEYONDHUMAN**, and **MAGNUS**.
 
 My focus is not just on making advanced technology work, but on turning it into something useful, visible, and meaningful for organizations, research initiatives, and people.
 
-## What I Am Building
+## Structure
 
-- AI solutions for automation, interaction, and decision support.
-- Humanoid robotics capabilities for demonstrations, research, and autonomy.
-- High-impact experiences that connect technology with institutions, audiences, and public events.
-- Collaborative innovation initiatives that transform emerging tech into usable outcomes.
+| Front | Focus |
+| --- | --- |
+| **NONHUMAN** | Exploration, concept development, and future-facing technology narratives around emerging systems and new digital experiences. |
+| **BEYONDHUMAN** | AI solutions, humanoid robotics, automation, interactive demonstrations, and applied innovation with real-world execution. |
+| **MAGNUS** | Technical development, systems implementation, structured delivery, and scalable execution for technology-driven initiatives. |
 
 ## Current Direction
 
 - Developing practical workflows around humanoid robotics and autonomous behavior.
 - Connecting AI systems with live interaction, presentations, and real environments.
 - Building professional collaborations where engineering, research, and visibility all create value together.
-- Expanding BEYONDHUMAN as a platform for advanced technology solutions.
+- Structuring my work so each initiative has a clear identity, purpose, and execution model.
 
-## Selected Work
+## What I Build
 
-| Project | Focus |
-| --- | --- |
-| [COLABORATIVO-UCV](https://github.com/diegopozzzo/COLABORATIVO-UCV) | Collaborative proposal and presentation for humanoid robotics development with Universidad Cesar Vallejo. |
-| [diegopozo.website](https://www.diegopozo.website/) | Personal site and public-facing professional presence. |
+- AI solutions for automation, interaction, and decision support.
+- Humanoid robotics capabilities for demonstrations, research, and autonomy.
+- High-impact experiences that connect technology with institutions, audiences, and public events.
+- Applied technology initiatives that combine strategy, engineering, and visibility.
+- Professional digital presence through [diegopozo.website](https://www.diegopozo.website/).
 
 ## Areas I Enjoy Working On
 
@@ -57,7 +59,7 @@ My focus is not just on making advanced technology work, but on turning it into 
 
 ## Contact
 
-- **Company:** BEYONDHUMAN
+- **Fronts:** NONHUMAN | BEYONDHUMAN | MAGNUS
 - **Website:** https://www.diegopozo.website/
 - **Email:** diegopozo@beyondhuman.services
 
