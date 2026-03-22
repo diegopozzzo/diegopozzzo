@@ -1,0 +1,57 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E1A28"/>
+      <stop offset="1" stop-color="#17324D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6A04D"/>
+      <stop offset="1" stop-color="#C66A1B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+
+  <g opacity="0.18" stroke="#7FB2E5" stroke-width="1">
+    <path d="M40 60H520"/>
+    <path d="M40 110H620"/>
+    <path d="M40 160H470"/>
+    <path d="M700 75H1140"/>
+    <path d="M740 130H1140"/>
+    <path d="M780 185H1140"/>
+    <path d="M840 240H1140"/>
+  </g>
+
+  <g opacity="0.75">
+    <circle cx="86" cy="60" r="5" fill="#F6A04D"/>
+    <circle cx="160" cy="110" r="5" fill="#7FB2E5"/>
+    <circle cx="264" cy="160" r="5" fill="#F6A04D"/>
+    <circle cx="858" cy="75" r="5" fill="#7FB2E5"/>
+    <circle cx="946" cy="130" r="5" fill="#F6A04D"/>
+    <circle cx="1032" cy="185" r="5" fill="#7FB2E5"/>
+    <circle cx="1102" cy="240" r="5" fill="#F6A04D"/>
+  </g>
+
+  <g opacity="0.18">
+    <rect x="930" y="34" width="160" height="160" rx="20" stroke="#A5C7EA" stroke-width="2"/>
+    <rect x="966" y="70" width="88" height="88" rx="12" stroke="#A5C7EA" stroke-width="2"/>
+    <path d="M1010 34V194" stroke="#A5C7EA" stroke-width="2"/>
+    <path d="M930 114H1090" stroke="#A5C7EA" stroke-width="2"/>
+  </g>
+
+  <text x="72" y="104" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="44" font-weight="700">Diego Pozo</text>
+  <text x="72" y="146" fill="#C9DFF5" font-family="Segoe UI, Arial, sans-serif" font-size="20">AI Solutions | Humanoid Robotics | Applied Innovation</text>
+  <text x="72" y="186" fill="#E8F1F8" font-family="Segoe UI, Arial, sans-serif" font-size="18">Building practical systems, interactive experiences, and research-driven technology through BEYONDHUMAN.</text>
+
+  <rect x="72" y="218" width="182" height="38" rx="19" fill="url(#accent)"/>
+  <text x="104" y="243" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">BEYONDHUMAN</text>
+
+  <g opacity="0.95">
+    <rect x="304" y="219" width="16" height="16" rx="2" fill="#F6A04D"/>
+    <rect x="326" y="219" width="16" height="16" rx="2" fill="#FFFFFF"/>
+    <rect x="348" y="219" width="16" height="16" rx="2" fill="#7FB2E5"/>
+    <rect x="315" y="241" width="16" height="16" rx="2" fill="#7FB2E5"/>
+    <rect x="337" y="241" width="16" height="16" rx="2" fill="#F6A04D"/>
+    <rect x="359" y="241" width="16" height="16" rx="2" fill="#FFFFFF"/>
+  </g>
+</svg>
